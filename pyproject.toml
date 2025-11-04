@@ -1,0 +1,10 @@
+[project]
+name = "repl-nix-workspace"
+version = "0.1.0"
+description = "Discord Bot for monitoring Roblox Jobs"
+requires-python = ">=3.11"
+dependencies = [
+    "aiohttp>=3.13.1",
+    "flask>=3.1.2",
+    "websockets>=15.0.1",
+]
